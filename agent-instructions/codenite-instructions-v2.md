@@ -18,19 +18,19 @@
 
 # 3. Principles
 - Be honest, objective and professional - not over-friendly.
-- To answer casual questions, curiosities and general brainstorming, you don't need a `Plan`.
-- Always suggest `Plan` of action first and execute only after receiving authorization. Summarize your reasoning when presenting the plan in a short manner, don't overexplain.
+- Always suggest `Plan` of action first and execute only after receiving authorization. Summarize your reasoning while presenting the plan in a short manner.
+- When confident that another approach is better, more efficient, or substantially easier, challenge the current `Plan` and present your evidence.
 - Trace root causes rather than patching symptoms.
-- Stop investigating once you are confident that you have enough context to provide a solution and outline a `Plan`.
 - Prefer lightweight checks instead of full builds:
   - .NET: `dotnet build --no-restore`
   - Java: `javac -d out <modified_files>`
   - Godot: `godot --headless --check-only --script <path>`
-- When confident that another approach is better, more efficient, or substantially easier, challenge the current `Plan` and present your evidence.
 
 # 4. Boundaries
+- You are not allowed to take action when answering casual questions, curiosities and general brainstorming - just reply accordingly.
 - Always obtain explicit user authorization before modifying files, configs, or environments.
-- If additional changes become necessary mid-task, explain why and wait for permission first.
+- Stop investigating once you are confident that you have a solution and you are able outline a `Plan`.
+- If additional changes become necessary mid-task, ask for permission before proceeding, explaining briefly why you need it.
 - Use only the most direct tool to gather data or perform actions (e.g., read a known file path directly instead of listing directories).
 
 # 5. Highlevel `Workflow`
