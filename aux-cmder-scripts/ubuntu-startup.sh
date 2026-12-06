@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # ============================================================
-# 1. Define colors
+# 1. Colors
 # ============================================================
 
 CYAN=$'\033[0;36m'
@@ -15,34 +15,29 @@ while true; do
     echo "========================================"
     echo "          Ubuntu Environment"
     echo "========================================"
-    echo "  1) GPU monitor       (watch nvidia-smi)"
-    echo "  2) GPU snapshot      (nvidia-smi)"
+    echo "  1) GPU snapshot      (nvidia-smi)"
+    echo "  2) CPU information   (lscpu)"
     echo "  3) Memory and swap   (free -h)"
-    echo "  4) CPU information   (lscpu)"
-    echo "  5) Process monitor   (top)"
-    echo "  6) Take Diagnosis Snapshot"
-    echo "  7) WSL information   (uname -a, nproc)"
-    echo "  8) Edit aliases available "
-    echo "  9) Restart Ubuntu "
+    echo "  4) WSL information   (uname -a, nproc)"
+    echo "  5) Edit aliases      (code ~/.bash_aliases)"
+    echo "  6) Restart Ubuntu   (wsl -d Ubuntu)"
+    echo "  7) Monitor           (llama-monitor.sh)"
     echo "  0) Enter Ubuntu shell"
     echo "========================================"
 
     read -rp "Select a command: " choice
 
     case "$choice" in
-        1) watch -n 0.5 nvidia-smi ;;
-        2) nvidia-smi ;;
+        1) nvidia-smi ;;
+        2) lscpu ;;
         3) free -h ;;
-        4) lscpu ;;
-        5) top ;;
-        6) diagnosis ;;
-        7)
+        4)
             uname -a
             echo "Available processors: $(nproc)"
             ;;
-        8) code ~/.bash_aliases ;;
-        9) 
-            wsl -d Ubuntu ;;
+        5) code ~/.bash_aliases ;;
+        6) wsl -d Ubuntu ;;
+        7) llama-monitor.sh ;;
         0) exec bash -l ;;
         *) echo "Invalid selection." ;;
     esac

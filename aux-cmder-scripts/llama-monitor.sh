@@ -124,7 +124,7 @@ while true; do
         6) monitor_snapshot ;;
         0)
             clear
-            exec bash -l
+            ubuntu-startup.sh
             ;;
         *)
             echo

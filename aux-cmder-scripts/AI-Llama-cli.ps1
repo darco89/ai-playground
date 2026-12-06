@@ -82,8 +82,8 @@ if ($answer -match '^(y|yes)$') {
     # After it exits, display its exit code and open an
     # interactive Ubuntu shell in this same console.
 
-    $llamaCliSessionCommand = './build/bin/llama-cli -m /home/kaputzz/AI/models/Granite-4.2-8B/granite-4.2-8b-Q4_K_M.gguf --n-gpu-layers 20 --ctx-size 8192 --threads 6 --batch-size 128 --ubatch-size 128; cliExitCode=$?; printf "\nllama-cli exited with code: %s\n" "$cliExitCode"; echo; exec bash -l'
-
+    #$llamaCliSessionCommand = './build/bin/llama-cli -m /home/kaputzz/AI/models/Granite-4.2-8B/granite-4.2-8b-Q4_K_M.gguf --n-gpu-layers 20 --ctx-size 8192 --threads 6 --batch-size 128 --ubatch-size 128; cliExitCode=$?; printf "\nllama-cli exited with code: %s\n" "$cliExitCode"; echo; exec bash -l'
+    $llamaCliSessionCommand = './build/bin/llama-cli -m /home/kaputzz/AI/models/Granite-4.2-8B/granite-4.2-8b-Q4_K_M.gguf -ngl 32 -c 8192 -ctk q8_0 -ctv q8_0 -fa on --jinja --no-reasoning-preserve; cliExitCode=$?; printf "\nllama-cli exited with code: %s\n" "$cliExitCode"; echo; exec bash -l'
     & wsl.exe --distribution Ubuntu --cd /home/kaputzz/AI/llama.cpp --exec bash -lc $llamaCliSessionCommand
 
 }

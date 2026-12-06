@@ -13,18 +13,17 @@ cd "$HOME/AI/llama.cpp" || {
 # 2. Define llama-server command
 # ============================================================
 
-# other args to consider
-# -ctk q8_0 
-
 llama_server_command=(
     ./build/bin/llama-server
     -m "$HOME/AI/models/Granite-4.2-8B/granite-4.2-8b-Q4_K_M.gguf"
     --host 127.0.0.1
     --port 8080
-    -ngl 30 -c 16384
-    -t 8 -tb 8
-    -b 1024 -ub 128
+    -ngl 32 -c 16384
+    # llama.cpp documents -t for generation and -tb for batch/prompt processing
+    # -t 8 -tb 8
+    #-b 2048 -ub 256
     -np 1
+    -ctk q8_0
     -ctv q8_0
     -fa on
     --jinja
