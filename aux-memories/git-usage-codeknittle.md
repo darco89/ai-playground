@@ -1,4 +1,4 @@
-# 1. Codenite Commit Identity
+# 1. CodeKnittle Commit Identity
 Whenever creating a Git commit, use this identity for both the author and committer:
 - Name: CodeKnittle
 - Email: codeknittle@darco89
