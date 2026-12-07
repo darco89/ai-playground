@@ -19,7 +19,7 @@ llama_server_command=(
     --host 127.0.0.1
     --port 8080
     -ngl 32 -c 16384
-    # llama.cpp documents -t for generation and -tb for batch/prompt processing
+    # llama.cpp documents -t for generation and -tb for batch/prompt processing | CHECK llama_kv_cache LOG
     # -t 8 -tb 8
     #-b 2048 -ub 256
     -np 1

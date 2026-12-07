@@ -12,7 +12,7 @@ if (Test-Path -LiteralPath $cmderProfile) {
 # ============================================================
 
 #$scriptDir = '/mnt/k/Arco/Dev/Projects/ai_models/aux-scripts/llama-monitor.sh'
-#$monitorCommand = "source $aliasMonitorLlama "
 $aliasMonitorLlama = 'llama-monitor'
+$monitorCommand = "source $aliasMonitorLlama"
 
-wsl.exe --distribution Ubuntu --cd /home/kaputzz --exec bash -lic $aliasMonitorLlama
+wsl.exe --distribution Ubuntu --cd /home/kaputzz --exec bash -lic $monitorCommand
