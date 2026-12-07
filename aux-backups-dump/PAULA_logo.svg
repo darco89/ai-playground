@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Big yellow star placed above the badge, behind the name -->
+  <polygon id="star" points="100,190 103,192 106,190 103,192 100,190 97,192 95,190 98,192 101,190" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+  
+  <!-- White badge -->
+  <circle cx="100" cy="100" r="80" fill="#FFFFFF" stroke="#000000" stroke-width="4"/>
+  
+  <!-- Company name centered inside the badge -->
+  <text x="100" y="110" font-size="18" text-anchor="middle" fill="#000000" font-family="Arial">PAULA</text>
+</svg>
