@@ -15,29 +15,29 @@ while true; do
     echo "========================================"
     echo "          Ubuntu Environment"
     echo "========================================"
-    echo "  1) GPU snapshot      (nvidia-smi)"
+    echo "  1) Edit aliases      (code ~/.bash_aliases)"
     echo "  2) CPU information   (lscpu)"
     echo "  3) Memory and swap   (free -h)"
     echo "  4) WSL information   (uname -a, nproc)"
-    echo "  5) Edit aliases      (code ~/.bash_aliases)"
-    echo "  6) Restart Ubuntu   (wsl -d Ubuntu)"
+    echo "  5) GPU snapshot      (nvidia-smi)"
     echo "  7) Monitor           (llama-monitor.sh)"
+    echo "  9) Restart Ubuntu    (wsl -d Ubuntu)"
     echo "  0) Enter Ubuntu shell"
     echo "========================================"
 
     read -rp "Select a command: " choice
 
     case "$choice" in
-        1) nvidia-smi ;;
+        1) code ~/.bash_aliases ;;
         2) lscpu ;;
         3) free -h ;;
         4)
             uname -a
             echo "Available processors: $(nproc)"
             ;;
-        5) code ~/.bash_aliases ;;
-        6) wsl -d Ubuntu ;;
+        5) nvidia-smi ;;
         7) llama-monitor.sh ;;
+        9) wsl -d Ubuntu ;;
         0) exec bash -l ;;
         *) echo "Invalid selection." ;;
     esac
