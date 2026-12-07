@@ -16,5 +16,5 @@ Write-Host ''
 # ============================================================
 
 #$startupScript = '/mnt/k/Arco/Dev/Projects/ai_models/aux-scripts/llama-start.sh'
-$aliasStartLlama = 'llama-start'
+$aliasStartLlama = 'llama-launcher'
 wsl.exe --distribution Ubuntu --cd /home/kaputzz/AI/llama.cpp --exec bash -lic $aliasStartLlama

@@ -17,10 +17,10 @@ while true; do
     echo "========================================"
     echo "  1) Edit aliases      (code ~/.bash_aliases)"
     echo "  2) CPU information   (lscpu)"
-    echo "  3) Memory and swap   (free -h)"
+
     echo "  4) WSL information   (uname -a, nproc)"
-    echo "  5) GPU snapshot      (nvidia-smi)"
-    echo "  7) Monitor           (llama-monitor.sh)"
+    echo "  5) GPU snapshot      (nvidia-smi - Screen)"
+    echo "  7) Monitor           (Llama Monitor - Screen)"
     echo "  9) Restart Ubuntu    (wsl -d Ubuntu)"
     echo "  0) Enter Ubuntu shell"
     echo "========================================"
@@ -30,7 +30,7 @@ while true; do
     case "$choice" in
         1) code ~/.bash_aliases ;;
         2) lscpu ;;
-        3) free -h ;;
+
         4)
             uname -a
             echo "Available processors: $(nproc)"

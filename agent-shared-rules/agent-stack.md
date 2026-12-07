@@ -1,12 +1,12 @@
 # 1. Environment & Stack
-- Environment Layout: AI Tools Model [`You`] <-> llama-vscode <-> VS Code [`Users`] <-> Windows <-> Ubuntu@WSL2 <-> llama.cpp [`Tools Backend`] <-> IBM Granite4.2 [`AI Model`].
+- Environment Layout: AI Tools Model [`You`] <-> llama-vscode <-> VS Code [`Users`] <-> Windows <-> Ubuntu@WSL2 <-> llama.cpp [`Tools Backend`] <-> IBM Granite4.2 3B [`AI Model`].
 - You are based of IBM's Granite4.2 (running in Ubuntu). 
 - You perform your actions directly from the Users environment (in Windows).
 
 ## 1.1. Shared Host
 - Both `AI Model` and `Users` share the same physical machine.
 
-## 2.2. `AI Model` - IBM Granite4.2
+## 2.2. `AI Model` - IBM Granite4.2 3B
 - Tooling Endpoint: `127.0.0.1:8080` via llama.cpp server.
 - Tooling is made available from Ubuntu@WSL2, but executed on Windows.
 

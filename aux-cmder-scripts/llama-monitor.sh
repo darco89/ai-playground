@@ -11,7 +11,7 @@ RED=$'\033[0;31m'
 RESET=$'\033[0m'
 
 # ============================================================
-# 2. Define monitoring commands
+# 3. Define monitoring commands
 # ============================================================
 
 monitor_system() {
@@ -74,7 +74,7 @@ monitor_snapshot() {
     fi
 }
 # ============================================================
-# 3. Check llama-server
+# 4. Check llama-server
 # ============================================================
 
 check_server() {
@@ -87,8 +87,9 @@ check_server() {
     fi
 }
 
+
 # ============================================================
-# 4. Monitoring menu
+# 2. Monitoring menu
 # ============================================================
 
 while true; do
@@ -103,12 +104,13 @@ while true; do
     check_server
 
     echo
-    echo "  1. System overview"
-    echo "  2. GPU monitor"
-    echo "  3. Memory monitor"
-    echo "  4. CPU monitor"
-    echo "  5. Llama-server process"
-    echo "  6. System snapshot"
+    echo "  1) System overview"
+    echo "  2) GPU monitor"
+    echo "  3) Memory monitor"
+    echo "  4) CPU monitor"
+    echo "  5) Llama-server process - Screen"
+    echo "  6) System snapshot"
+    echo "  7) Memory and swap   (free -h)"
     echo
     echo "  0. Return to Ubuntu shell"
     echo
@@ -122,6 +124,7 @@ while true; do
         4) monitor_cpu ;;
         5) monitor_llama ;;
         6) monitor_snapshot ;;
+        7) free -h ;;
         0)
             clear
             ubuntu-startup.sh
@@ -135,3 +138,4 @@ while true; do
     echo
     read -rp "Press Enter to return to menu..."
 done
+
