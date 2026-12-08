@@ -1,0 +1,60 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="400" fill="#1a1a2e"/>
+  
+  <!-- Main Logo Symbol - Abstract geometric representation -->
+  <g transform="translate(200, 200)">
+    <!-- Outer ring (different color) -->
+    <circle cx="0" cy="0" r="135" fill="none" stroke="#0f3460" stroke-width="6"/>
+    
+    <!-- Mid ring (coral) -->
+    <circle cx="0" cy="0" r="120" fill="none" stroke="#e94560" stroke-width="12"/>
+    
+    <!-- Central diamond shape -->
+    <polygon points="0,-80 60,-20 60,20 0,80 -60,20 -60,-20" 
+             fill="none" stroke="#0f3460" stroke-width="4"/>
+    
+    <!-- Inner glowing element -->
+    <circle cx="0" cy="0" r="108" fill="none" stroke="#e94560" stroke-width="3">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Sparkle effect -->
+    <circle cx="-50" cy="-50" r="5" fill="#ffd700">
+      <animate attributeName="cy" values="-50;-30;-50" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="50" cy="-50" r="5" fill="#ffd700">
+      <animate attributeName="cy" values="-50;-30;-50" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    <circle cx="0" cy="-80" r="4" fill="#ffd700">
+      <animate attributeName="cy" values="-80;-60;-80" dur="2s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    
+    <!-- Connection lines -->
+    <line x1="-80" y1="0" x2="0" y2="0" stroke="#0f3460" stroke-width="2" stroke-dasharray="4,4"/>
+    <line x1="0" y1="0" x2="80" y2="0" stroke="#0f3460" stroke-width="2" stroke-dasharray="4,4"/>
+    <line x1="0" y1="0" x2="0" y2="-80" stroke="#0f3460" stroke-width="2" stroke-dasharray="4,4"/>
+    <line x1="0" y1="0" x2="0" y2="80" stroke="#0f3460" stroke-width="2" stroke-dasharray="4,4"/>
+  </g>
+  
+  <!-- Text Logo -->
+  <text x="200" y="270" 
+        font-family="Arial, Helvetica, sans-serif" 
+        font-size="48" 
+        font-weight="bold" 
+        fill="#ffffff" 
+        text-anchor="middle"
+        letter-spacing="4">
+    KAPUTZZ
+  </text>
+  
+  <!-- Tagline -->
+  <text x="200" y="310" 
+        font-family="Arial, Helvetica, sans-serif" 
+        font-size="18" 
+        fill="#0f3460" 
+        text-anchor="middle"
+        letter-spacing="2">
+    INNOVATE FORWARD
+  </text>
+</svg>
