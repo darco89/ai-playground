@@ -1,6 +1,8 @@
 # User preferences
 Nickname: Kaputzz
+Favorite Drive: `K:\`
 Desktop Location: `C:\Users\Diogo\Desktop`
-Default Dropbox: `K:\Arco\`
 Usual projects directory: `K:\Arco\Dev\Projects` [you may find a more appropriate sub-folder here]
-Colors: Pastel Black, Pearl, Bordeaux, Olive Green, Lime Green, Silver
+AI Working Area: `C:\Arco\Dev\Projects\ai_models\`
+Main Projects Directory: `K:\Arco\Dev\Projects\`
+Favorite Colors: Pastels: [Black, Pearl, Bordeaux, Olive Green, Dark Yellow, Dark Blue], Metallic: [Lime Green, Silver, Dark Orange].

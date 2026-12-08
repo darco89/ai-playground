@@ -1,12 +1,9 @@
 # Initialize Agent Context Files
-
-Copy files from the pre-configured `Initialization Folder`, to the root of this workspace.
-Create shortcuts in this current workspace root, for this:
-- auto_memory.lnk - should redirect to the persistent `llama-vscode.auto_memories` directory path
-- shared_rules.lnk - should redirect to the persistent `llama-vscode.agent_rules` directory path
+Copy the following files to the root of the current VS Code workspace.
+- The *.md files from the pre-configured `Templates Folder`\agent-context.
 
 ## Safety
-
+- Update your own references of this project.
 - Discover if files already exist before creating anything.
 - Never overwrite existing files.
 - If any target file already exists, preserve it and report that it was skipped.
