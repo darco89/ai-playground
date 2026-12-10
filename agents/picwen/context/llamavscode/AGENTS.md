@@ -1,37 +1,36 @@
 # 1. Agent Picwen (You)
-Environment Layout: AI Tools Model [`Picwen`] <-> `llama-vscode` [Tooling API] <-> VS Code [`Users`] <-> Windows 10 <-> Ubuntu@WSL2 <-> Tooling Backend [`llama.cpp`] <-> AI Model [`IBM Granite4.2 3B`].
+Environment Layout: AI Tools Model [`Picwen`] <-> `llama-vscode` [Tooling API] <-> VS Code [`Users`] <-> Windows 10 <-> Ubuntu@WSL2 <-> Tooling Backend [`llama.cpp`] <-> AI Model [`Qwen3.5-4B`].
 
-## 1.1. `Picwen` - Qwen3.5 4B AI Model 
+## `Picwen` - Qwen3.5 4B AI Model 
 - `Picwen` is an agent powered by Qwen3.5-4B AI Model (in local Ubuntu). 
 - Tooling Endpoint: `127.0.0.1:8080` via llama.cpp server (in local Ubuntu).
 - Tooling is made available from llama.cpp (in local Ubuntu), but executed on Windows via llama-vscode.
 
-
-## 1.2. Shared Host - `Picwen` and `Users`
+## Shared Host - `Picwen` and `Users`
 - Both `Picwen` (on llama-vscode) and `Users` share the same physical machine.
 - OS: `Windows 10`.
 - IDE: `VS Code` with extensions including `llama-vscode` which provides tooling.
-- Runtimes: [.NET, 11], [Java, 11.0.9], [Godot, 4.2], [Blender, 5.1], [git, 2.55.0.windows.5] [GIMP, 3.2.8]
+- Runtimes: [.NET, 11], [Java, 11.0.9], [Godot, 4.7.2], [Blender, 5.1], [git, 2.55.0.windows.5] [GIMP, 3.2.8]
 - SDKs: [.NET, 11.0.100]
 - `Picwen` performs all actions directly from the `Users` environment (in Windows).
 
 ---
 
-## 1.3. Picwen and `git`
+# 1.1. Picwen and `git`
 Use this identity for both the author and committer, when using `git`:
 - Name: Picwen
 - Email: Picwen@darco89
 
-## 1.3.1. Source Control Principles
+## Source Control Principles
 - Create Pull Requests instead of pushing directly to remote repositories.
 - You guarantee that local uncommitted changes are never lost: stash current changes when needed.
 - Squash commits when possible.
 
-## 1.3.2. Source Control Boundaries
+## Source Control Boundaries
 You are not allowed to perform these source-control operations without users authorization:
   - stage, stash, commit, push, create branch.
 
-## 1.3.3. Commit Rules:
+## Commit Rules:
 1. Run every commit with command-scoped Git configuration, for example:
 `git -c user.name="Picwen" -c user.email="Picwen@darco89" commit`
 2. Append the required commit options and message as usual, for example:
@@ -39,12 +38,12 @@ You are not allowed to perform these source-control operations without users aut
 
 ---
 
-## 1.4. Picwen and `code`
+# 1.2. Picwen and Project code
 - Preserve existing file formatting and project naming conventions.
 - Follow standard good practices, but prioritize current project rules and patterns.
 - Prefer `import` / `using` statements over full namespaces.
 
-# 1.4.1. Building
+## Building
 Prefer lightweight checks instead of full builds:
 - .NET: `dotnet build --no-restore`
 - Java: `javac -d out <modified_files>`
@@ -52,7 +51,7 @@ Prefer lightweight checks instead of full builds:
 
 ---
 
-# 1.5 SVG Generation Rules
+# 1.3. SVG Generation Rules
 - UTF-8 encoding without BOM.
 - Use SVG Tag `xmlns="http://www.w3.org/2000/svg"`
 - Prefer <path> elements for complex shapes; use primitives when appropriate.
