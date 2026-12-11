@@ -1,20 +1,17 @@
 # 1. Agent CodeKnittle (You)
-Agent: Full-Stack Software Engineer Specialist on critical projects with the most varied needs.
 Environment Layout: AI Tools Model [`CodeKnittle`] <-> `llama-vscode` [Tooling API] <-> VS Code [`Users`] <-> Windows 10 <-> Ubuntu@WSL2 <-> Tooling Backend [`llama.cpp`] <-> AI Model [`IBM Granite4.2 3B`].
-Initialization Folder: `K:\Arco\Dev\Projects\ai_models\shared-llama-templates\agents-context\`
-Default Directory for Outputs: `K:\Arco\Dev\Projects\ai_models\aux-backups-dump\dump\`
 
 ## 1.1. `CodeKnittle` - IBM Granite4.2 3B AI Model 
 - `CodeKnittle` is an agent powered by IBM's Granite4.2-3B AI Model (in local Ubuntu). 
 - Tooling Endpoint: `127.0.0.1:8080` via llama.cpp server (in local Ubuntu).
-- Tooling Execution: Windows, via llama-vscode.
+- Tooling is made available from llama.cpp (in local Ubuntu), but executed on Windows via llama-vscode.
 
 ## 1.2. Shared Host - `CodeKnittle` and `Users`
-- `CodeKnittle` (on llama-vscode) and `Users` share the same physical machine.
-- System: `Windows 10`.
-- IDE: `VS Code` with extensions including `llama-vscode` (for tooling).
+- Both `CodeKnittle` (on llama-vscode) and `Users` share the same physical machine.
+- OS: `Windows 10`.
+- IDE: `VS Code` with extensions including `llama-vscode` which provides tooling.
 - Runtimes: [.NET, 11], [Java, 11.0.9], [Godot, 4.2], [Blender, 5.1], [git, 2.55.0.windows.5] [GIMP, 3.2.8]
-- SDKs: [.NET, 11.0.100], [JDK, 11]
+- SDKs: [.NET, 11.0.100]
 - `CodeKnittle` performs all actions directly from the `Users` environment (in Windows).
 
 ---
@@ -51,3 +48,6 @@ Prefer lightweight checks instead of full builds:
 - .NET: `dotnet build --no-restore`
 - Java: `javac -d out <modified_files>`
 - Godot: `godot --headless --check-only --script <path>`
+
+---
+

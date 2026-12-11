@@ -1,6 +1,12 @@
+
+> **Goal:** Provide the agent with initial context files.
+> **Templates Folder**: `K:\Arco\Dev\Projects\ai_models\agents\codeknittle\context\llamavscode`
+
+---
+
 # Initialize Agent Context Files
 Copy the following files to the root of the current VS Code workspace.
-- The *.md files from the pre-configured `Templates Folder`\agent-context.
+- The *.md files from the pre-configured `Templates Folder`.
 
 ## Safety
 - Update your own references of this project.
