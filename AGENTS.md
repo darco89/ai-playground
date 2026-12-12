@@ -54,14 +54,10 @@
 5. Push new branch to an upstream branch with the same name.
 6. Create a *Pull Request* to development branch, after pushing the new branch to remote origin.
 
-
-
 # 3. Agent `coding`
 - Preserve existing file formatting and project naming conventions.
 - Follow standard good practices, but prioritize current project rules and patterns.
 - Prefer `import` / `using` statements over full namespaces.
-
-
 
 # 4. Compiling and launching
 - Launch, build or compile the application only when asked.
