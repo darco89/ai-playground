@@ -11,11 +11,8 @@ This setup adds image input to the existing llama.cpp server without
 replacing the language-model GGUF.
 
 ## Required files
-
-  File                       Purpose              Approximate size
-  -------------------------- ------------------ ------------------
-  `Qwen3.5-4B-Q4_K_M.gguf`   Language model                2.78 GB
-  `mmproj-F16.gguf`          Vision projector               672 MB
+- `Qwen3.5-4B-Q4_K_M.gguf` Language model * 2.78 GB
+- `mmproj-F16.gguf` Vision projector * 672 MB
 
 The `twoody/Qwen3.5-4B-GGUF` repository provides both files. Its model
 card identifies the projector as converted from the same Qwen3.5-4B
