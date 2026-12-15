@@ -14,7 +14,7 @@ This is an initialization/setup command.
 
 Execute the full workflow silently and report without asking for confirmation at each step.
 
-**Templates Folder**: `K:\Arco\Dev\Projects\AI-HUB\llama-vscode\agents-setup\codector\agent-context`
+**Templates Folder**: `K:\Arco\Dev\AI-HUB\llama-vscode\agents-setup\codector\agent-context`
 
 **AI-Directory**: `K:\Arco\Dev\AI-HUB\AI-bin`
 
