@@ -14,7 +14,7 @@ This is an initialization/setup command.
 
 Execute the full workflow silently and report without asking for confirmation at each step.
 
-**Templates Folder**: `K:\Arco\Dev\AI-HUB\llama-vscode\agents-setup\codector\agent-context`
+**Templates Folder**: `K:\Arco\Dev\AI-HUB\llama-vscode\agents-setup\codector-v1\agent-context`
 
 **AI-Directory**: `K:\Arco\Dev\AI-HUB\AI-bin`
 
@@ -49,7 +49,7 @@ Recognize and refer to the user's **AI-Directory** as `{{UserDirectory}}`.
 ### 2.2.1. New Workspace file
 
 - Create a file called `ai-project.code-workspace`, at the root of this VS Code workspace:
-  - Make sure this file includes both: the `{{ProjectRoot}}` and the `{{UserDirectory}}`, as in:
+  - Make sure this file includes both: the `{{ProjectRoot}}` and the `{{UserDirectory}}`, as in this *json*:
 
           {
             "folders": [

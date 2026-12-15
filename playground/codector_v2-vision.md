@@ -1,3 +1,5 @@
+# SEE NEXT:
+
 # Qwen3.5-4B Vision Support with llama.cpp
 
 ## Purpose
@@ -7,8 +9,7 @@ The existing Q4_K_M GGUF contains the language model. Image
 understanding requires a separate multimodal projector file, commonly
 named `mmproj`.
 
-This setup adds image input to the existing llama.cpp server without
-replacing the language-model GGUF.
+This setup adds image input to the existing llama.cpp server.
 
 ## Required files
 - `Qwen3.5-4B-Q4_K_M.gguf` Language model * 2.78 GB
