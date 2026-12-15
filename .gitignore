@@ -1,10 +1,10 @@
 desktop.ini
-.wslconfig
-*.log
-.vscode/
 *.lnk
 *.zip
+*.log
+*.code-workspace
+.vscode/
 .dump/
-ai_playground.code-workspace
-
-
+/SOUL.md
+/AGENTS.md
+/USER.md
