@@ -9,9 +9,9 @@ CHAT_TEMPLATE="$HOME/AI/models/Qwen3.5-4B/qwen_template.jinja"
 SERVER_HOST="127.0.0.1"
 SERVER_PORT="8080"
 
+# later: enable vision with mmproj:  --mmproj ~/AI/models/Qwen3.5-4B/mmproj-F16.gguf \ 
 ~/AI/llama.cpp/build/bin/llama-server \
   --model ~/AI/models/Qwen3.5-4B/Qwen3.5-4B-Q4_K_M.gguf \
-  --mmproj ~/AI/models/Qwen3.5-4B/mmproj-F16.gguf \
   --host 127.0.0.1 \
   --port 8080 \
   -ngl 99 \
